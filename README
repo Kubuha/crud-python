@@ -1,0 +1,25 @@
+# Aplikacja CRUD w Pythonie
+
+Projekt demonstracyjny aplikacji CRUD (Create, Read, Update, Delete)
+stworzony w celu nauki podstaw architektury aplikacji oraz operacji na danych.
+
+## Funkcjonalności
+- dodawanie rekordów
+- wyświetlanie danych
+- edycja istniejących wpisów
+- usuwanie danych
+
+## Technologie
+- Python
+
+## Czego się nauczyłem
+- projektowania prostych aplikacji
+- logiki CRUD
+- pracy z danymi
+- organizacji kodu
+
+## Możliwe usprawnienia
+- dodanie testów
+- walidacja danych wejściowych
+- interfejs webowy
+- baza danych
